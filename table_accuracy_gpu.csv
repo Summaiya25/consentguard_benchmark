@@ -1,0 +1,12 @@
+scenario,sum,count,acc_%
+A1_stripped,100,100,100.0
+A2_pixel_tamper,100,100,100.0
+A3_assertion_edit,100,100,100.0
+A4_expired,100,100,100.0
+A5_replay,100,100,100.0
+S1_unrestricted,100,100,100.0
+S2_cond_nobox,100,100,100.0
+S3a_cond_1box,100,100,100.0
+S3b_cond_3box,100,100,100.0
+S4_cond_task_denied,100,100,100.0
+S5_prohibited,100,100,100.0
